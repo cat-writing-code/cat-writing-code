@@ -74,15 +74,18 @@ present in an array.<br />
 
 **[Pomodoro Timer](https://cat-writing-code.github.io/pomodoro-timer/)** <br />
 &ensp;Functional study tool.<br />
+
+**CMSC434 (Introduction to Human-Computer Interactions) Kitchen Kompanion (Fall 2026)** <br />
+&ensp;Group project making a kitchen resource management app.
+&ensp;Grade: 90/100 <br />
+<br />
 <br />
 <br />
 ## Up and Coming Projects: <br />
   **CMSC498A (Independent Study) with Stevens Millers (Fall 2026)** <br />
   &ensp;Creating a game based off of a short story I have written.
   <br />
-  **CMSC434 (Introduction to Human-Computer Interactions) Kitchen Kompanion (Fall 2026)** <br />
-  &ensp;Group project making a kitchen resource management app.
-<br />
+
 <br />
 <br />
 
