@@ -83,7 +83,7 @@ present in an array.<br />
 <br />
 ## Up and Coming Projects: <br />
   **CMSC498A (Independent Study) with Stevens Millers (Fall 2026)** <br />
-  &ensp;Creating a game based off of a short story I have written.
+  &ensp;Creating a game based off of a short story I have written. Study extended to present at a local gaming showcase.
   <br />
 <br />
 <br />
