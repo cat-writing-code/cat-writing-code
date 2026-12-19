@@ -76,7 +76,7 @@ present in an array.<br />
 &ensp;Functional study tool.<br />
 
 **CMSC434 (Introduction to Human-Computer Interactions) Kitchen Kompanion (Fall 2026)** <br />
-&ensp;Group project making a kitchen resource management app.
+&ensp;Group project making a kitchen resource management app.<br />
 &ensp;Grade: 90/100 <br />
 <br />
 <br />
@@ -85,7 +85,6 @@ present in an array.<br />
   **CMSC498A (Independent Study) with Stevens Millers (Fall 2026)** <br />
   &ensp;Creating a game based off of a short story I have written.
   <br />
-
 <br />
 <br />
 
